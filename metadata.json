@@ -1,0 +1,7 @@
+{
+  "name": "MediCare AI Clinic",
+  "description": "A modern healthcare portal featuring appointment booking, insurance verification, and a real-time conversational AI voice assistant powered by Gemini Live API.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
