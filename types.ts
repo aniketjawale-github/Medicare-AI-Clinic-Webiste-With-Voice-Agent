@@ -27,7 +27,10 @@ export enum Page {
   DOCTORS = 'DOCTORS',
   BOOKING = 'BOOKING',
   INSURANCE = 'INSURANCE',
-  CONTACT = 'CONTACT'
+  CONTACT = 'CONTACT',
+  DASHBOARD = 'DASHBOARD',
+  ADMIN = 'ADMIN',
+  LOGIN = 'LOGIN'
 }
 
 export interface AppointmentDraft {
@@ -36,4 +39,24 @@ export interface AppointmentDraft {
   date?: string;
   time?: string;
   patientName?: string;
+}
+
+export interface Booking {
+  id: string;
+  doctorId: string;
+  doctorName: string;
+  serviceId: string;
+  date: string;
+  time: string;
+  patientName: string;
+  patientEmail: string;
+  status: 'Confirmed' | 'Cancelled';
+  createdAt: number;
+}
+
+export interface User {
+  id: string;
+  username: string;
+  role: 'ADMIN' | 'USER';
+  token: string;
 }
